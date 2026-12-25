@@ -1,0 +1,38 @@
+:root {
+    --ink: #171714;
+    --muted: #74746d;
+    --paper: #f7f7f2;
+    --cream: #efeee6;
+    --line: #deded5;
+    --olive: #5f6548;
+    --orange: #d65f32;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.app-shell {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-shell>main {
+    flex: 1;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Inter, Avenir, "Segoe UI", sans-serif;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}

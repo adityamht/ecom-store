@@ -1,0 +1,116 @@
+.primary-button,
+.checkout-button {
+    min-height: 52px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    border: 0;
+    background: var(--ink);
+    color: white;
+    padding: 0 28px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 180ms ease;
+}
+
+.primary-button:hover,
+.checkout-button:hover {
+    background: var(--orange);
+    transform: translateY(-2px);
+}
+
+.eyebrow {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--olive);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+}
+
+.section-heading h2,
+.page-heading h1,
+.cart-heading h1,
+.checkout-heading h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 500;
+    letter-spacing: -0.04em;
+}
+
+.products-page,
+.cart-page,
+.checkout-page {
+    max-width: 1280px;
+    margin: auto;
+    padding: 40px 36px 45px;
+}
+
+.empty-cart,
+.state-page {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 20px;
+    text-align: center;
+}
+
+.state-page h1,
+.empty-cart h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.state-page p,
+.empty-cart p {
+    margin: 14px 0 26px;
+    color: var(--muted);
+}
+
+.utility-page {
+    max-width: 1280px;
+    margin: auto;
+    padding: 28px 18px 48px;
+}
+
+.product-info small,
+.cart-details small,
+.checkout-item-details small {
+    color: var(--muted);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+}
+
+.remove-button,
+.text-button,
+.back-button {
+    border: 0;
+    border-bottom: 1px solid var(--muted);
+    background: transparent;
+    color: var(--muted);
+    padding: 2px 0;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+@media (max-width: 760px) {
+
+    .products-page,
+    .cart-page,
+    .checkout-page {
+        padding: 28px 18px 36px;
+    }
+
+    .utility-page {
+        padding: 20px 18px 36px;
+    }
+}
